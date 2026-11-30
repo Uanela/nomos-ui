@@ -1,3 +1,5 @@
+"use client";
+
 import { type ReactElement } from "react";
 import Modal, { ModalProps } from "../modal";
 import Button, { ButtonProps } from "../button";
