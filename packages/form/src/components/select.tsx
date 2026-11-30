@@ -148,10 +148,10 @@ export default function Select<T extends string = string>({
                 ))
               ) : (
                 <span
-                  {...valueProps}
+                  {...(valueProps as any)}
                   className={twMerge(
                     "text-muted-foreground",
-                    valueProps?.className
+                    valueProps?.className,
                   )}
                 >
                   {placeholder !== undefined ? placeholder : `${label}...`}
@@ -171,7 +171,7 @@ export default function Select<T extends string = string>({
                     value={option.value}
                     className={twMerge(
                       isSelected && "bg-blue-50",
-                      itemProps?.className
+                      itemProps?.className,
                     )}
                   >
                     {option.label}
@@ -251,3 +251,4 @@ export default function Select<T extends string = string>({
     </div>
   );
 }
+

@@ -193,7 +193,11 @@ export default function Input<
               handleOnChange(value, e);
             }
           }}
-          value={typeof currentValue === "undefined" ? "" : currentValue}
+          value={
+            [null, undefined].includes(currentValue as any)
+              ? undefined
+              : (currentValue as string | number)
+          }
           placeholder={
             placeholder !== undefined ? placeholder : `${label ? label : ""}...`
           }
