@@ -12,6 +12,12 @@ import { useProvider } from "@nomos-ui/core";
 import { extractMutation } from "@nomos-ui/core/utils";
 import { useSearchParams, useUpdateSearchParams } from "@nomos-ui/core/hooks";
 
+/** Search param that opens the update modal for the record with this id */
+export const UPDATE_PARAM = "update";
+
+/** Search param that opens the create modal when set to `true` */
+export const CREATE_PARAM = "create";
+
 /**
  * Props for the ListPageTemplate component
  *
@@ -91,6 +97,10 @@ export type ListPageTemplateProps<T extends BaseData> = {
 /**
  * A generic list page template that handles data fetching, filtering, pagination,
  * and CRUD operations via modals.
+ *
+ * The modals can also be opened from the URL, so other pages can link to
+ * them: `?update=<id>` opens `UpdateDataModal` for that record and
+ * `?create=true` opens `CreateDataModal`. Closing the modal clears the param.
  *
  * @template T - The type of data being listed
  *
@@ -263,6 +273,34 @@ export default function ListPageTemplate<T extends BaseData>({
   const [updateModalIsOpen, setUpdateModalIsOpen] = useState(false);
   const [idToUpdate, setIdToUpdate] = useState("");
 
+  const updateParam = String(searchParams.get(UPDATE_PARAM) || "");
+  const createParam = String(searchParams.get(CREATE_PARAM) || "");
+
+  useEffect(() => {
+    if (!UpdateDataModal || !updateParam) return;
+    setIdToUpdate(updateParam);
+    setUpdateModalIsOpen(true);
+  }, [updateParam]);
+
+  useEffect(() => {
+    if (CreateDataModal && createParam === "true") setModalIsOpen(true);
+  }, [createParam]);
+
+  function setCreateModalOpen(action: React.SetStateAction<boolean>) {
+    const isOpen = typeof action === "function" ? action(modalIsOpen) : action;
+    setModalIsOpen(isOpen);
+    if (!isOpen && createParam)
+      updateSearchParams([{ name: CREATE_PARAM, value: "" }]);
+  }
+
+  function setUpdateModalOpen(action: React.SetStateAction<boolean>) {
+    const isOpen =
+      typeof action === "function" ? action(updateModalIsOpen) : action;
+    setUpdateModalIsOpen(isOpen);
+    if (!isOpen && updateParam)
+      updateSearchParams([{ name: UPDATE_PARAM, value: "" }]);
+  }
+
   function modalOnClickCreate(
     e: React.MouseEvent<HTMLButtonElement> | React.MouseEvent<HTMLAnchorElement>
   ) {
@@ -401,13 +439,13 @@ export default function ListPageTemplate<T extends BaseData>({
       </div>
 
       {CreateDataModal && (
-        <CreateDataModal isOpen={modalIsOpen} setIsOpen={setModalIsOpen} />
+        <CreateDataModal isOpen={modalIsOpen} setIsOpen={setCreateModalOpen} />
       )}
       {UpdateDataModal && (
         <UpdateDataModal
           id={idToUpdate}
           isOpen={updateModalIsOpen}
-          setIsOpen={setUpdateModalIsOpen}
+          setIsOpen={setUpdateModalOpen}
         />
       )}
     </>
