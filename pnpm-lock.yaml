@@ -35,21 +35,6 @@ importers:
 
   packages/common:
     dependencies:
-      '@nomos-ui/common':
-        specifier: ^0.3.1
-        version: 0.3.2(42431b10d17312e6c87c83bfad232d33)
-      '@nomos-ui/core':
-        specifier: ^0.4.0
-        version: 0.4.0(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form':
-        specifier: ^0.2.0
-        version: 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout':
-        specifier: ^0.0.6
-        version: 0.0.6(404bec6693750bd65b10f1e17891a8c9)
-      '@nomos-ui/uanela-redux-next':
-        specifier: ^0.3.1
-        version: 0.3.2(408f90f123b5da2ed939e964f858d568)
       '@radix-ui/react-accordion':
         specifier: ^1.2.12
         version: 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -96,6 +81,9 @@ importers:
         specifier: ^3.3.1
         version: 3.6.0
     devDependencies:
+      '@nomos-ui/core':
+        specifier: ^0.5.3
+        version: 0.5.3(77f3d819b788acbf71e479b607265a6d)
       '@types/node':
         specifier: ^24.9.1
         version: 24.13.3
@@ -138,21 +126,6 @@ importers:
 
   packages/core:
     dependencies:
-      '@nomos-ui/common':
-        specifier: ^0.3.1
-        version: 0.3.2(11a81a6a3f5891ee3ec8dda585f8dd15)
-      '@nomos-ui/core':
-        specifier: ^0.5.1
-        version: 0.5.2(1586084cfbfec668c39559a1e442cfb4)
-      '@nomos-ui/form':
-        specifier: ^0.2.0
-        version: 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout':
-        specifier: ^0.0.6
-        version: 0.0.6(d7c7a4e299f7eab8da74389c6cabf865)
-      '@nomos-ui/uanela-redux-next':
-        specifier: ^0.3.1
-        version: 0.3.2(c538528be61b8b2b9e7bd10c9b46a238)
       '@tailwindcss/postcss':
         specifier: ^4.1.16
         version: 4.3.3
@@ -220,18 +193,9 @@ importers:
 
   packages/form:
     dependencies:
-      '@nomos-ui/common':
-        specifier: ^0.3.1
-        version: 0.3.2(9cadfd73e4d54facace05f4f11742ae2)
-      '@nomos-ui/core':
-        specifier: ^0.5.1
-        version: 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/layout':
-        specifier: ^0.0.6
-        version: 0.0.6(404bec6693750bd65b10f1e17891a8c9)
-      '@nomos-ui/uanela-redux-next':
-        specifier: ^0.3.1
-        version: 0.3.2(f69c76a2d2a0588a717c83a38faab866)
+      '@base-ui/react':
+        specifier: ^1.7.0
+        version: 1.9.0(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-select':
         specifier: ^2.2.6
         version: 2.3.7(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -341,21 +305,6 @@ importers:
 
   packages/layout:
     dependencies:
-      '@nomos-ui/common':
-        specifier: ^0.3.1
-        version: 0.3.2(fde9ba61666483612cc29a0115d54ed0)
-      '@nomos-ui/core':
-        specifier: ^0.5.1
-        version: 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form':
-        specifier: ^0.2.0
-        version: 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout':
-        specifier: ^0.0.6
-        version: 0.0.6(404bec6693750bd65b10f1e17891a8c9)
-      '@nomos-ui/uanela-redux-next':
-        specifier: ^0.3.1
-        version: 0.3.2(2dfb13401d487815172b4cab8571ce16)
       '@radix-ui/react-slot':
         specifier: ^1.2.3
         version: 1.3.3(@types/react@19.2.8)(react@19.2.3)
@@ -387,6 +336,12 @@ importers:
         specifier: ^3.5.0
         version: 3.6.0
     devDependencies:
+      '@nomos-ui/core':
+        specifier: ^0.5.3
+        version: 0.5.3(20585625621a57e0f5cb335f808c7d5c)
+      '@nomos-ui/form':
+        specifier: ^0.4.10
+        version: 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
       '@types/node':
         specifier: ^24.9.1
         version: 24.13.3
@@ -439,6 +394,9 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.3(react@19.2.3)
     devDependencies:
+      '@nomos-ui/core':
+        specifier: ^0.5.3
+        version: 0.5.3(98a66dadf6fd36a8ecc7e067c0fd5628)
       '@types/node':
         specifier: ^24.9.1
         version: 24.13.3
@@ -481,21 +439,6 @@ importers:
 
   packages/tanstack-router-adapter:
     dependencies:
-      '@nomos-ui/common':
-        specifier: ^0.3.1
-        version: 0.3.2(7e008ef1eda00c0a1eadea613e36b3c6)
-      '@nomos-ui/core':
-        specifier: ^0.5.1
-        version: 0.5.2(b6f43430c8b30ea6c80d5be61c7b73d3)
-      '@nomos-ui/form':
-        specifier: ^0.2.0
-        version: 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout':
-        specifier: ^0.0.6
-        version: 0.0.6(52dc77a236182c9f77a3bfd4bbc7fd8d)
-      '@nomos-ui/uanela-redux-next':
-        specifier: ^0.3.1
-        version: 0.3.2(df4692b8c5adda6dbcae6954d12ff4ff)
       '@tanstack/react-router':
         specifier: ^1.163.3
         version: 1.170.18(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -509,6 +452,9 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.3(react@19.2.3)
     devDependencies:
+      '@nomos-ui/core':
+        specifier: ^0.5.3
+        version: 0.5.3(98a66dadf6fd36a8ecc7e067c0fd5628)
       '@types/node':
         specifier: ^24.9.1
         version: 24.13.3
@@ -551,25 +497,19 @@ importers:
 
   packages/uanela-redux-next:
     dependencies:
-      '@nomos-ui/common':
-        specifier: ^0.5.1
-        version: 0.5.1(78eba7667c0571b8648d4054da44337e)
-      '@nomos-ui/core':
-        specifier: ^0.5.2
-        version: 0.5.2(9eb3fc82fe44ef1a215be4877d5b8c1e)
-      '@nomos-ui/form':
-        specifier: ^0.2.0
-        version: 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout':
-        specifier: ^0.0.6
-        version: 0.0.6(6a50b286aef0de37e2f5265093e16fbe)
-      '@nomos-ui/uanela-redux-next':
-        specifier: ^0.3.1
-        version: 0.3.2(24626759573796f88200552fdec7c0e2)
       uuid4:
         specifier: ^2.0.3
         version: 2.0.3
     devDependencies:
+      '@nomos-ui/common':
+        specifier: ^0.5.2
+        version: 0.5.2(a3da40df28e3de8e921888ef72471cf5)
+      '@nomos-ui/core':
+        specifier: ^0.5.3
+        version: 0.5.3(36ed9a3f2006a1f21289f44eb98cbb31)
+      '@nomos-ui/form':
+        specifier: ^0.4.10
+        version: 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
       '@reduxjs/toolkit':
         specifier: ^2.11.2
         version: 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
@@ -800,6 +740,9 @@ packages:
     resolution: {integrity: sha512-Q/N6JNWvIvPnLDvjlE1OUBLPQHH6l3CltCEsHIujp45zQUSSh8K+gHnaEX45yAT1nyngnINhvWtzN+Nb9D8RAQ==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/runtime@8.1.5':
+    resolution: {integrity: sha512-XR0q8unX25uRjgbf0N34x/Tn8KCOkRnipHql9RNQZZ9pAgkmrps/C/sdnKPeNj9jIXQjE/cwQOBXRXB8b/LtRA==}
+
   '@babel/template@7.29.7':
     resolution: {integrity: sha512-puq+Gf35oI24FeN11LkoUQFqv9uwNeWpxXZi/Ji3rRIoKAzKnxRaZ+Gkj0vKS9ZCiTESfng1N9LyOyXvo+m+Gg==}
     engines: {node: '>=6.9.0'}
@@ -811,6 +754,33 @@ packages:
   '@babel/types@7.29.8':
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
     engines: {node: '>=6.9.0'}
+
+  '@base-ui/react@1.9.0':
+    resolution: {integrity: sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ==}
+    engines: {node: '>=14.0.0'}
+    peerDependencies:
+      '@date-fns/tz': ^1.2.0
+      '@types/react': ^17 || ^18 || ^19
+      date-fns: ^4.0.0
+      react: ^17 || ^18 || ^19
+      react-dom: ^17 || ^18 || ^19
+    peerDependenciesMeta:
+      '@date-fns/tz':
+        optional: true
+      '@types/react':
+        optional: true
+      date-fns:
+        optional: true
+
+  '@base-ui/utils@0.5.0':
+    resolution: {integrity: sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A==}
+    peerDependencies:
+      '@types/react': ^17 || ^18 || ^19
+      react: ^17 || ^18 || ^19
+      react-dom: ^17 || ^18 || ^19
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
 
   '@bcoe/v8-coverage@0.2.3':
     resolution: {integrity: sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==}
@@ -1510,8 +1480,8 @@ packages:
       sonner: ^2.0.7
       tailwind-merge: ^3.3.1
 
-  '@nomos-ui/common@0.5.1':
-    resolution: {integrity: sha512-6HYTBto34O+AwjOi9II3P2J/WoLyU/mK9i+n/TI2hZb5K2W8me1zJdODepyrA8RbTM3/M8kZFKMOOs95SdVSeQ==}
+  '@nomos-ui/common@0.5.2':
+    resolution: {integrity: sha512-nHlXkpzSt6nvC5kRjeGbKI1Iex27Oldm3LGHnSk8GW4zQBCkNhBF9Hxdpt/Q8cjAphkWO6V/LtC2u1SymNF+Qg==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       '@nomos-ui/core': ^0.4.0
@@ -1545,10 +1515,14 @@ packages:
       react-hook-form: ^7.0.0
       tailwind-merge: ^3.5.0
 
-  '@nomos-ui/core@0.4.0':
-    resolution: {integrity: sha512-nhMMdSOWACcw6pRbEhvIL2AtJYqZFySsSLbNATOw28cA6qM8I01LOjSDx97XLgu04IZ1bFGJYtd5V1skI7vnLA==}
+  '@nomos-ui/core@0.5.3':
+    resolution: {integrity: sha512-P5YscAy7GPjnjb/WW6vg7WgqKdcq3V+3Oq8HZnbLq8RuhqACBXEYjHq7VBGPiCOGONDk2lFCUYVC/nOZWvj47A==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
+      '@nomos-ui/common': ^0.3.1
+      '@nomos-ui/form': ^0.2.0
+      '@nomos-ui/layout': ^0.0.6
+      '@nomos-ui/uanela-redux-next': ^0.3.1
       '@tailwindcss/postcss': ^4.1.16
       '@tailwindcss/vite': ^4.1.16
       class-variance-authority: ^0.7.1
@@ -1559,30 +1533,8 @@ packages:
       react-hook-form: ^7.0.0
       tailwind-merge: ^3.5.0
 
-  '@nomos-ui/core@0.5.2':
-    resolution: {integrity: sha512-VQ+aopfYQJ/LqMkhfUqXpQ7ULDJ1fjTQETS9RDAkcD7faha7cvG9JimaBZNroWh6RB7tuqhENik94jil/unmOg==}
-    engines: {node: '>=18.0.0'}
-    peerDependencies:
-      '@tailwindcss/postcss': ^4.1.16
-      '@tailwindcss/vite': ^4.1.16
-      class-variance-authority: ^0.7.1
-      clsx: ^2.1.1
-      lucide-react: ^0.548.0
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
-      react-hook-form: ^7.0.0
-      tailwind-merge: ^3.5.0
-
-  '@nomos-ui/form@0.1.2':
-    resolution: {integrity: sha512-FojeXlrLEup1oXBeHsHoXewGxIlOFVbt6qXjHvLKcx9F2PcwU5QrRi7i58RfrS4zYRL2K/9gpOvF1RQausiGiQ==}
-    engines: {node: '>=18.0.0'}
-    peerDependencies:
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
-      react-hook-form: ^7.0.0
-
-  '@nomos-ui/form@0.2.1':
-    resolution: {integrity: sha512-SjYlonE45cu6vQngMSq1fjav9uCbW+nWk+87BJOIrOeNjw9Ef1JvRjFRP9Ph/6sayQOAmPi/nJKxTBDKo9+12w==}
+  '@nomos-ui/form@0.4.10':
+    resolution: {integrity: sha512-kJ8WUxuH/S+BS3QMo+FjmmprK+rGtlCV7rivJarr/jliPIDfe0WG5aG6pdO7SpcaqfZJ8aTN3XmLvX3kLaT45g==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
@@ -4428,6 +4380,9 @@ packages:
   reselect@5.1.1:
     resolution: {integrity: sha512-K/BG6eIky/SBpzfHZv/dd+9JBFiS4SWV7FIujVyJRux6e45+73RaUHXLmIR1f7WOMaQ0U1km6qwklRQxpJJY0w==}
 
+  reselect@5.3.0:
+    resolution: {integrity: sha512-XGoLeRAVzUTcJ1qkxPQhDJyIZ5d6zzZD9nT7AEZOaaU9UbWclhycElmhO+VD5bFeLuzhPBaOV2oXC8uG35ZSpg==}
+
   resolve-cwd@3.0.0:
     resolution: {integrity: sha512-OrZaX2Mb+rJCpH/6CpSqt9xFVpN++x01XnN2ie9g6P5/3xelLAkXWVADpdz1IHD/KFfEXyE6V0U01OQ3UO2rEg==}
     engines: {node: '>=8'}
@@ -4915,6 +4870,11 @@ packages:
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
+  use-sync-external-store@1.7.0:
+    resolution: {integrity: sha512-6L+EeigHMQhdaIPNIFUKwfWJSwWFQ8gJbJ2DLOs5sDIegTwR9fRxvnM3uciHKjIZhFz+KAv2emhWMRvDmMcY8A==}
+    peerDependencies:
+      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+
   user-home@2.0.0:
     resolution: {integrity: sha512-KMWqdlOcjCYdtIJpicDSFBQ8nFwS2i9sslAd6f4+CBGcU4gist2REnr2fxj2YocvJFxSF3ZOHLYLVZnUxv4BZQ==}
     engines: {node: '>=0.10.0'}
@@ -5347,6 +5307,8 @@ snapshots:
 
   '@babel/runtime@7.28.4': {}
 
+  '@babel/runtime@8.1.5': {}
+
   '@babel/template@7.29.7':
     dependencies:
       '@babel/code-frame': 7.29.7
@@ -5369,6 +5331,29 @@ snapshots:
     dependencies:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
+
+  '@base-ui/react@1.9.0(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+    dependencies:
+      '@babel/runtime': 8.1.5
+      '@base-ui/utils': 0.5.0(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@floating-ui/react-dom': 2.1.9(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@floating-ui/utils': 0.2.12
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      use-sync-external-store: 1.7.0(react@19.2.3)
+    optionalDependencies:
+      '@types/react': 19.2.8
+
+  '@base-ui/utils@0.5.0(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+    dependencies:
+      '@babel/runtime': 8.1.5
+      '@floating-ui/utils': 0.2.12
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      reselect: 5.3.0
+      use-sync-external-store: 1.7.0(react@19.2.3)
+    optionalDependencies:
+      '@types/react': 19.2.8
 
   '@bcoe/v8-coverage@0.2.3': {}
 
@@ -5987,12 +5972,12 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.1
 
-  '@nomos-ui/common@0.3.2(11a81a6a3f5891ee3ec8dda585f8dd15)':
+  '@nomos-ui/common@0.3.2(077b6d3bb20d5f2da6e9239758737ade)':
     dependencies:
-      '@nomos-ui/core': 0.5.2(1586084cfbfec668c39559a1e442cfb4)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(d7c7a4e299f7eab8da74389c6cabf865)
-      '@nomos-ui/uanela-redux-next': 0.3.2(c538528be61b8b2b9e7bd10c9b46a238)
+      '@nomos-ui/core': 0.5.3(36ed9a3f2006a1f21289f44eb98cbb31)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(decebdc6c070cb9ec04283653f09d4d7)
+      '@nomos-ui/uanela-redux-next': 0.3.2(468e6f98ad5e4cdefb30ece74f4546e3)
       '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -6009,21 +5994,46 @@ snapshots:
       tailwind-merge: 3.6.0
     transitivePeerDependencies:
       - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
       - change-case-all
       - deep-equal
       - pluralize
       - react-redux
-      - vite
       - zod
 
-  '@nomos-ui/common@0.3.2(42431b10d17312e6c87c83bfad232d33)':
+  '@nomos-ui/common@0.3.2(2ce4338e951ceaff35d5d429542a4a6c)':
     dependencies:
-      '@nomos-ui/core': 0.4.0(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(404bec6693750bd65b10f1e17891a8c9)
-      '@nomos-ui/uanela-redux-next': 0.3.2(408f90f123b5da2ed939e964f858d568)
+      '@nomos-ui/core': 0.5.3(98a66dadf6fd36a8ecc7e067c0fd5628)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(4ee0020a1a2df200d11fe1808c533bd6)
+      '@nomos-ui/uanela-redux-next': 0.3.2(6b86b893c3796c90a5f732a45d7dfa9e)
+      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
+      '@tailwindcss/postcss': 4.3.3
+      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
+      class-variance-authority: 0.7.1
+      clsx: 2.1.1
+      lucide-react: 0.562.0(react@19.2.3)
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      react-hook-form: 7.70.0(react@19.2.3)
+      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      tailwind-merge: 3.6.0
+    transitivePeerDependencies:
+      - '@reduxjs/toolkit'
+      - change-case-all
+      - deep-equal
+      - pluralize
+      - react-redux
+      - zod
+
+  '@nomos-ui/common@0.3.2(b4219f4a19b6577779cd2b30ca3ddb4d)':
+    dependencies:
+      '@nomos-ui/core': 0.5.3(77f3d819b788acbf71e479b607265a6d)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(41a7f3795e944f300bfdb6e9e35728c9)
+      '@nomos-ui/uanela-redux-next': 0.3.2(b362d3b442fdc15ac4b9c79d9c0115c7)
       '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -6040,52 +6050,18 @@ snapshots:
       tailwind-merge: 3.6.0
     transitivePeerDependencies:
       - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
       - change-case-all
       - deep-equal
       - pluralize
       - react-redux
-      - vite
       - zod
 
-  '@nomos-ui/common@0.3.2(4d6a778db82df194298f76af067c08dc)':
+  '@nomos-ui/common@0.3.2(ecba66b05477935a067a0b42047d8bf5)':
     dependencies:
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(3e35f7b623e967a61a665c8a34a102a5)
-      '@nomos-ui/uanela-redux-next': 0.3.2(a962ef9e485bbfa72d625cee395d0a4b)
-      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - vite
-      - zod
-
-  '@nomos-ui/common@0.3.2(58c55213b5a52c98e889e7f0f5a1f7d7)':
-    dependencies:
-      '@nomos-ui/core': 0.5.2(9eb3fc82fe44ef1a215be4877d5b8c1e)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(b9cb1122558cf2eed4ce9d324da80253)
-      '@nomos-ui/uanela-redux-next': 0.3.2(c8f86bad59460978a8579a5ab7e39758)
+      '@nomos-ui/core': 0.5.3(36ed9a3f2006a1f21289f44eb98cbb31)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(05baef8dd175fe34b643fdf856ffc6ea)
+      '@nomos-ui/uanela-redux-next': 0.3.2(e01766208a62903259c041132d08c144)
       '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -6108,18 +6084,20 @@ snapshots:
       - react-redux
       - zod
 
-  '@nomos-ui/common@0.3.2(78eba7667c0571b8648d4054da44337e)':
+  '@nomos-ui/common@0.5.2(3cfea6a3195918fda666c46799278cef)':
     dependencies:
-      '@nomos-ui/core': 0.5.2(9eb3fc82fe44ef1a215be4877d5b8c1e)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(6a50b286aef0de37e2f5265093e16fbe)
-      '@nomos-ui/uanela-redux-next': 0.3.2(23ef80a5aca57351580c31834a73b2de)
+      '@nomos-ui/common': 0.3.2(2ce4338e951ceaff35d5d429542a4a6c)
+      '@nomos-ui/core': 0.5.3(98a66dadf6fd36a8ecc7e067c0fd5628)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(4ee0020a1a2df200d11fe1808c533bd6)
+      '@nomos-ui/uanela-redux-next': 0.3.2(6b86b893c3796c90a5f732a45d7dfa9e)
       '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-popover': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
       '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
+      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
       class-variance-authority: 0.7.1
       clsx: 2.1.1
       lucide-react: 0.562.0(react@19.2.3)
@@ -6136,211 +6114,15 @@ snapshots:
       - deep-equal
       - pluralize
       - react-redux
-      - vite
       - zod
 
-  '@nomos-ui/common@0.3.2(7e008ef1eda00c0a1eadea613e36b3c6)':
+  '@nomos-ui/common@0.5.2(a3da40df28e3de8e921888ef72471cf5)':
     dependencies:
-      '@nomos-ui/core': 0.5.2(b6f43430c8b30ea6c80d5be61c7b73d3)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(52dc77a236182c9f77a3bfd4bbc7fd8d)
-      '@nomos-ui/uanela-redux-next': 0.3.2(df4692b8c5adda6dbcae6954d12ff4ff)
-      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - vite
-      - zod
-
-  '@nomos-ui/common@0.3.2(9cadfd73e4d54facace05f4f11742ae2)':
-    dependencies:
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/layout': 0.0.6(@radix-ui/react-slot@1.3.3(@types/react@19.2.8)(react@19.2.3))(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/uanela-redux-next': 0.3.2(f69c76a2d2a0588a717c83a38faab866)
-      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - vite
-      - zod
-
-  '@nomos-ui/common@0.3.2(cdc9be2c6d783b57cc7583f4e915beba)':
-    dependencies:
-      '@nomos-ui/core': 0.5.2(b6f43430c8b30ea6c80d5be61c7b73d3)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(ef0fce18128082f8b0c7fcce4051eaf5)
-      '@nomos-ui/uanela-redux-next': 0.3.2(3130f55d88a1590b20b45c26ea32d298)
-      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@reduxjs/toolkit'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - zod
-
-  '@nomos-ui/common@0.3.2(e8616ed6489c3ae43a07e4f988907507)':
-    dependencies:
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(3e35f7b623e967a61a665c8a34a102a5)
-      '@nomos-ui/uanela-redux-next': 0.3.2(a962ef9e485bbfa72d625cee395d0a4b)
-      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      tailwind-merge: 3.6.0
-
-  '@nomos-ui/common@0.3.2(e9b8efa233c9a7062010b7e1f609b6b6)':
-    dependencies:
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(3e35f7b623e967a61a665c8a34a102a5)
-      '@nomos-ui/uanela-redux-next': 0.3.2(6b273d8efbf65db535d22587ebaf0364)
-      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@reduxjs/toolkit'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - zod
-
-  '@nomos-ui/common@0.3.2(ef676ed2423d55c68ff1b57c7d628546)':
-    dependencies:
-      '@nomos-ui/core': 0.5.2(1586084cfbfec668c39559a1e442cfb4)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(a3dc927f1044ac36035b116aff44e8be)
-      '@nomos-ui/uanela-redux-next': 0.3.2(acfb2b16a940236682187449ee8b373a)
-      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@reduxjs/toolkit'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - zod
-
-  '@nomos-ui/common@0.3.2(fde9ba61666483612cc29a0115d54ed0)':
-    dependencies:
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(404bec6693750bd65b10f1e17891a8c9)
-      '@nomos-ui/uanela-redux-next': 0.3.2(2dfb13401d487815172b4cab8571ce16)
-      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - vite
-      - zod
-
-  '@nomos-ui/common@0.5.1(78eba7667c0571b8648d4054da44337e)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(78eba7667c0571b8648d4054da44337e)
-      '@nomos-ui/core': 0.5.2(9eb3fc82fe44ef1a215be4877d5b8c1e)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(6a50b286aef0de37e2f5265093e16fbe)
-      '@nomos-ui/uanela-redux-next': 0.3.2(23ef80a5aca57351580c31834a73b2de)
+      '@nomos-ui/common': 0.3.2(ecba66b05477935a067a0b42047d8bf5)
+      '@nomos-ui/core': 0.5.3(36ed9a3f2006a1f21289f44eb98cbb31)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(05baef8dd175fe34b643fdf856ffc6ea)
+      '@nomos-ui/uanela-redux-next': 0.3.2(e01766208a62903259c041132d08c144)
       '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -6364,7 +6146,38 @@ snapshots:
       - deep-equal
       - pluralize
       - react-redux
-      - vite
+      - zod
+
+  '@nomos-ui/common@0.5.2(d553b0582850f05274a5f6291927443b)':
+    dependencies:
+      '@nomos-ui/common': 0.3.2(b4219f4a19b6577779cd2b30ca3ddb4d)
+      '@nomos-ui/core': 0.5.3(77f3d819b788acbf71e479b607265a6d)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(41a7f3795e944f300bfdb6e9e35728c9)
+      '@nomos-ui/uanela-redux-next': 0.3.2(b362d3b442fdc15ac4b9c79d9c0115c7)
+      '@radix-ui/react-accordion': 1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-hover-card': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-popover': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
+      '@tailwindcss/postcss': 4.3.3
+      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
+      class-variance-authority: 0.7.1
+      clsx: 2.1.1
+      lucide-react: 0.548.0(react@19.2.3)
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      react-hook-form: 7.70.0(react@19.2.3)
+      sonner: 2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      tailwind-merge: 3.6.0
+    transitivePeerDependencies:
+      - '@reduxjs/toolkit'
+      - '@types/react'
+      - '@types/react-dom'
+      - change-case-all
+      - deep-equal
+      - pluralize
+      - react-redux
       - zod
 
   '@nomos-ui/core@0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)':
@@ -6379,12 +6192,13 @@ snapshots:
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
 
-  '@nomos-ui/core@0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)':
+  '@nomos-ui/core@0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.562.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)':
     dependencies:
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
       class-variance-authority: 0.7.1
       clsx: 2.1.1
+      lucide-react: 0.562.0(react@19.2.3)
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
       react-hook-form: 7.70.0(react@19.2.3)
@@ -6414,8 +6228,12 @@ snapshots:
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
 
-  '@nomos-ui/core@0.4.0(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)':
+  '@nomos-ui/core@0.5.3(20585625621a57e0f5cb335f808c7d5c)':
     dependencies:
+      '@nomos-ui/common': 0.3.2(b4219f4a19b6577779cd2b30ca3ddb4d)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(41a7f3795e944f300bfdb6e9e35728c9)
+      '@nomos-ui/uanela-redux-next': 0.3.2(409d01f8a69e26b7d98104ea47d4f675)
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
       class-variance-authority: 0.7.1
@@ -6426,103 +6244,28 @@ snapshots:
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
 
-  '@nomos-ui/core@0.5.2(1586084cfbfec668c39559a1e442cfb4)':
+  '@nomos-ui/core@0.5.3(275c53e4d077f6595f68c49f52d12c1b)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(ef676ed2423d55c68ff1b57c7d628546)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(a3dc927f1044ac36035b116aff44e8be)
-      '@nomos-ui/uanela-redux-next': 0.3.2(acfb2b16a940236682187449ee8b373a)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - sonner
-      - vite
-      - zod
-
-  '@nomos-ui/core@0.5.2(30397b8a71e3741596e75a1422fab041)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(ef676ed2423d55c68ff1b57c7d628546)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(a3dc927f1044ac36035b116aff44e8be)
-      '@nomos-ui/uanela-redux-next': 0.3.2(acfb2b16a940236682187449ee8b373a)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@nomos-ui/form'
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@reduxjs/toolkit'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - sonner
-      - zod
-
-  '@nomos-ui/core@0.5.2(39ededf64754640f545cfb4df484bbcb)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(4d6a778db82df194298f76af067c08dc)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(3e35f7b623e967a61a665c8a34a102a5)
-      '@nomos-ui/uanela-redux-next': 0.3.2(3b38ce918ad9efa40fb45db793e4294f)
+      '@nomos-ui/common': 0.3.2(2ce4338e951ceaff35d5d429542a4a6c)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(4ee0020a1a2df200d11fe1808c533bd6)
+      '@nomos-ui/uanela-redux-next': 0.3.2(6b7a10f3decfe8d212c4a670feee06ac)
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
       class-variance-authority: 0.7.1
       clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
+      lucide-react: 0.562.0(react@19.2.3)
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - sonner
-      - vite
-      - zod
 
-  '@nomos-ui/core@0.5.2(9eb3fc82fe44ef1a215be4877d5b8c1e)':
+  '@nomos-ui/core@0.5.3(36ed9a3f2006a1f21289f44eb98cbb31)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(58c55213b5a52c98e889e7f0f5a1f7d7)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(b9cb1122558cf2eed4ce9d324da80253)
-      '@nomos-ui/uanela-redux-next': 0.3.2(c8f86bad59460978a8579a5ab7e39758)
+      '@nomos-ui/common': 0.5.2(a3da40df28e3de8e921888ef72471cf5)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(05baef8dd175fe34b643fdf856ffc6ea)
+      '@nomos-ui/uanela-redux-next': 0.3.2(5073049f8ed7e64eed38b9d1d547c5b2)
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
       class-variance-authority: 0.7.1
@@ -6532,58 +6275,13 @@ snapshots:
       react-dom: 19.2.3(react@19.2.3)
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - sonner
-      - vite
-      - zod
 
-  '@nomos-ui/core@0.5.2(b6f43430c8b30ea6c80d5be61c7b73d3)':
+  '@nomos-ui/core@0.5.3(77f3d819b788acbf71e479b607265a6d)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(cdc9be2c6d783b57cc7583f4e915beba)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(ef0fce18128082f8b0c7fcce4051eaf5)
-      '@nomos-ui/uanela-redux-next': 0.3.2(3130f55d88a1590b20b45c26ea32d298)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - sonner
-      - vite
-      - zod
-
-  '@nomos-ui/core@0.5.2(e61cdb4436e8a25e0a6634f368b43576)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(e9b8efa233c9a7062010b7e1f609b6b6)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(3e35f7b623e967a61a665c8a34a102a5)
-      '@nomos-ui/uanela-redux-next': 0.3.2(6b273d8efbf65db535d22587ebaf0364)
+      '@nomos-ui/common': 0.5.2(d553b0582850f05274a5f6291927443b)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(41a7f3795e944f300bfdb6e9e35728c9)
+      '@nomos-ui/uanela-redux-next': 0.3.2(fd323315fab08d7cc4a309a06c813848)
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
       class-variance-authority: 0.7.1
@@ -6593,28 +6291,29 @@ snapshots:
       react-dom: 19.2.3(react@19.2.3)
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@nomos-ui/form'
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@reduxjs/toolkit'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - sonner
-      - zod
 
-  '@nomos-ui/form@0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)':
+  '@nomos-ui/core@0.5.3(8b216b8877a6c2f4e327ecec82d9fa4e)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(e8616ed6489c3ae43a07e4f988907507)
-      '@nomos-ui/core': 0.5.2(e61cdb4436e8a25e0a6634f368b43576)
-      '@nomos-ui/layout': 0.0.6(3e35f7b623e967a61a665c8a34a102a5)
-      '@nomos-ui/uanela-redux-next': 0.3.2(3b38ce918ad9efa40fb45db793e4294f)
-      '@radix-ui/react-select': 2.3.7(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
+      '@nomos-ui/common': 0.3.2(ecba66b05477935a067a0b42047d8bf5)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(05baef8dd175fe34b643fdf856ffc6ea)
+      '@nomos-ui/uanela-redux-next': 0.3.2(5073049f8ed7e64eed38b9d1d547c5b2)
+      '@tailwindcss/postcss': 4.3.3
+      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
+      class-variance-authority: 0.7.1
+      clsx: 2.1.1
+      lucide-react: 0.562.0(react@19.2.3)
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      react-hook-form: 7.70.0(react@19.2.3)
+      tailwind-merge: 3.6.0
+
+  '@nomos-ui/core@0.5.3(96728c624141396fe938a72e76e0ab69)':
+    dependencies:
+      '@nomos-ui/common': 0.3.2(b4219f4a19b6577779cd2b30ca3ddb4d)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(41a7f3795e944f300bfdb6e9e35728c9)
+      '@nomos-ui/uanela-redux-next': 0.3.2(fd323315fab08d7cc4a309a06c813848)
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
       class-variance-authority: 0.7.1
@@ -6624,29 +6323,29 @@ snapshots:
       react-dom: 19.2.3(react@19.2.3)
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - sonner
-      - vite
-      - zod
 
-  '@nomos-ui/form@0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)':
+  '@nomos-ui/core@0.5.3(98a66dadf6fd36a8ecc7e067c0fd5628)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(ef676ed2423d55c68ff1b57c7d628546)
-      '@nomos-ui/core': 0.5.2(30397b8a71e3741596e75a1422fab041)
-      '@nomos-ui/layout': 0.0.6(a3dc927f1044ac36035b116aff44e8be)
-      '@nomos-ui/uanela-redux-next': 0.3.2(acfb2b16a940236682187449ee8b373a)
-      '@radix-ui/react-select': 2.3.7(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
+      '@nomos-ui/common': 0.5.2(3cfea6a3195918fda666c46799278cef)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(4ee0020a1a2df200d11fe1808c533bd6)
+      '@nomos-ui/uanela-redux-next': 0.3.2(6b7a10f3decfe8d212c4a670feee06ac)
+      '@tailwindcss/postcss': 4.3.3
+      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
+      class-variance-authority: 0.7.1
+      clsx: 2.1.1
+      lucide-react: 0.562.0(react@19.2.3)
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      react-hook-form: 7.70.0(react@19.2.3)
+      tailwind-merge: 3.6.0
+
+  '@nomos-ui/core@0.5.3(fa205f368de9418eed62c0b77f193baa)':
+    dependencies:
+      '@nomos-ui/common': 0.3.2(077b6d3bb20d5f2da6e9239758737ade)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(05baef8dd175fe34b643fdf856ffc6ea)
+      '@nomos-ui/uanela-redux-next': 0.3.2(5073049f8ed7e64eed38b9d1d547c5b2)
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
       class-variance-authority: 0.7.1
@@ -6656,28 +6355,16 @@ snapshots:
       react-dom: 19.2.3(react@19.2.3)
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@reduxjs/toolkit'
-      - '@types/react'
-      - '@types/react-dom'
-      - change-case-all
-      - deep-equal
-      - pluralize
-      - react-redux
-      - sonner
-      - vite
-      - zod
 
-  '@nomos-ui/form@0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)':
+  '@nomos-ui/form@0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(fde9ba61666483612cc29a0115d54ed0)
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/layout': 0.0.6(404bec6693750bd65b10f1e17891a8c9)
-      '@nomos-ui/uanela-redux-next': 0.3.2(408f90f123b5da2ed939e964f858d568)
+      '@base-ui/react': 1.9.0(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@nomos-ui/common': 0.3.2(b4219f4a19b6577779cd2b30ca3ddb4d)
+      '@nomos-ui/core': 0.5.3(96728c624141396fe938a72e76e0ab69)
+      '@nomos-ui/layout': 0.0.6(41a7f3795e944f300bfdb6e9e35728c9)
+      '@nomos-ui/uanela-redux-next': 0.3.2(b362d3b442fdc15ac4b9c79d9c0115c7)
       '@radix-ui/react-select': 2.3.7(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-slider': 1.4.7(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
       '@radix-ui/react-switch': 1.3.7(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@tailwindcss/postcss': 4.3.3
@@ -6690,6 +6377,7 @@ snapshots:
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
     transitivePeerDependencies:
+      - '@date-fns/tz'
       - '@radix-ui/react-accordion'
       - '@radix-ui/react-dialog'
       - '@radix-ui/react-hover-card'
@@ -6697,6 +6385,7 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
       - change-case-all
+      - date-fns
       - deep-equal
       - pluralize
       - react-redux
@@ -6704,13 +6393,15 @@ snapshots:
       - vite
       - zod
 
-  '@nomos-ui/form@0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)':
+  '@nomos-ui/form@0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(11a81a6a3f5891ee3ec8dda585f8dd15)
-      '@nomos-ui/core': 0.5.2(1586084cfbfec668c39559a1e442cfb4)
-      '@nomos-ui/layout': 0.0.6(d7c7a4e299f7eab8da74389c6cabf865)
-      '@nomos-ui/uanela-redux-next': 0.3.2(c538528be61b8b2b9e7bd10c9b46a238)
+      '@base-ui/react': 1.9.0(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@nomos-ui/common': 0.3.2(077b6d3bb20d5f2da6e9239758737ade)
+      '@nomos-ui/core': 0.5.3(fa205f368de9418eed62c0b77f193baa)
+      '@nomos-ui/layout': 0.0.6(decebdc6c070cb9ec04283653f09d4d7)
+      '@nomos-ui/uanela-redux-next': 0.3.2(468e6f98ad5e4cdefb30ece74f4546e3)
       '@radix-ui/react-select': 2.3.7(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@radix-ui/react-slider': 1.4.7(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
       '@radix-ui/react-switch': 1.3.7(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@tailwindcss/postcss': 4.3.3
@@ -6723,6 +6414,7 @@ snapshots:
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
     transitivePeerDependencies:
+      - '@date-fns/tz'
       - '@radix-ui/react-accordion'
       - '@radix-ui/react-dialog'
       - '@radix-ui/react-hover-card'
@@ -6730,6 +6422,7 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
       - change-case-all
+      - date-fns
       - deep-equal
       - pluralize
       - react-redux
@@ -6737,54 +6430,10 @@ snapshots:
       - vite
       - zod
 
-  '@nomos-ui/layout@0.0.6(3e35f7b623e967a61a665c8a34a102a5)':
-    dependencies:
-      '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      tailwind-merge: 3.6.0
-
-  '@nomos-ui/layout@0.0.6(404bec6693750bd65b10f1e17891a8c9)':
-    dependencies:
-      '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      tailwind-merge: 3.6.0
-
-  '@nomos-ui/layout@0.0.6(52dc77a236182c9f77a3bfd4bbc7fd8d)':
-    dependencies:
-      '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      tailwind-merge: 3.6.0
-
-  '@nomos-ui/layout@0.0.6(6a50b286aef0de37e2f5265093e16fbe)':
+  '@nomos-ui/layout@0.0.6(05baef8dd175fe34b643fdf856ffc6ea)':
     dependencies:
       '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.562.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
       '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
@@ -6796,9 +6445,10 @@ snapshots:
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
 
-  '@nomos-ui/layout@0.0.6(@radix-ui/react-slot@1.3.3(@types/react@19.2.8)(react@19.2.3))(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)':
+  '@nomos-ui/layout@0.0.6(41a7f3795e944f300bfdb6e9e35728c9)':
     dependencies:
       '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
       '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
@@ -6810,191 +6460,42 @@ snapshots:
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
 
-  '@nomos-ui/layout@0.0.6(a3dc927f1044ac36035b116aff44e8be)':
+  '@nomos-ui/layout@0.0.6(4ee0020a1a2df200d11fe1808c533bd6)':
     dependencies:
-      '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      tailwind-merge: 3.6.0
-
-  '@nomos-ui/layout@0.0.6(b9cb1122558cf2eed4ce9d324da80253)':
-    dependencies:
-      '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.562.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.562.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      tailwind-merge: 3.6.0
-
-  '@nomos-ui/layout@0.0.6(d7c7a4e299f7eab8da74389c6cabf865)':
-    dependencies:
-      '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
-      '@tailwindcss/postcss': 4.3.3
-      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      lucide-react: 0.548.0(react@19.2.3)
-      react: 19.2.3
-      react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.70.0(react@19.2.3)
-      tailwind-merge: 3.6.0
-
-  '@nomos-ui/layout@0.0.6(ef0fce18128082f8b0c7fcce4051eaf5)':
-    dependencies:
-      '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.562.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
       '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
       '@tailwindcss/postcss': 4.3.3
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
       class-variance-authority: 0.7.1
       clsx: 2.1.1
+      lucide-react: 0.562.0(react@19.2.3)
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
       react-hook-form: 7.70.0(react@19.2.3)
       tailwind-merge: 3.6.0
 
-  '@nomos-ui/uanela-redux-next@0.3.2(23ef80a5aca57351580c31834a73b2de)':
+  '@nomos-ui/layout@0.0.6(decebdc6c070cb9ec04283653f09d4d7)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(78eba7667c0571b8648d4054da44337e)
-      '@nomos-ui/core': 0.5.2(9eb3fc82fe44ef1a215be4877d5b8c1e)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(6a50b286aef0de37e2f5265093e16fbe)
-      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
-      change-case-all: 2.1.0
-      deep-equal: 2.2.3
-      lucide-react: 0.562.0(react@19.2.3)
-      pluralize: 8.0.0
-      react: 19.2.3
-      react-hook-form: 7.70.0(react@19.2.3)
-      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
-      tailwind-merge: 3.6.0
-      uuid4: 2.0.3
-      zod: 4.4.3
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@tailwindcss/postcss'
-      - '@tailwindcss/vite'
-      - '@types/react'
-      - '@types/react-dom'
-      - class-variance-authority
-      - clsx
-      - react-dom
-      - sonner
-      - vite
-
-  '@nomos-ui/uanela-redux-next@0.3.2(24626759573796f88200552fdec7c0e2)':
-    dependencies:
-      '@nomos-ui/common': 0.5.1(78eba7667c0571b8648d4054da44337e)
-      '@nomos-ui/core': 0.5.2(9eb3fc82fe44ef1a215be4877d5b8c1e)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(6a50b286aef0de37e2f5265093e16fbe)
-      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
-      change-case-all: 2.1.0
-      deep-equal: 2.2.3
-      lucide-react: 0.562.0(react@19.2.3)
-      pluralize: 8.0.0
-      react: 19.2.3
-      react-hook-form: 7.70.0(react@19.2.3)
-      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
-      tailwind-merge: 3.6.0
-      uuid4: 2.0.3
-      zod: 4.4.3
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@tailwindcss/postcss'
-      - '@tailwindcss/vite'
-      - '@types/react'
-      - '@types/react-dom'
-      - class-variance-authority
-      - clsx
-      - react-dom
-      - sonner
-      - vite
-
-  '@nomos-ui/uanela-redux-next@0.3.2(2dfb13401d487815172b4cab8571ce16)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(fde9ba61666483612cc29a0115d54ed0)
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(404bec6693750bd65b10f1e17891a8c9)
-      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
-      change-case-all: 2.1.0
-      deep-equal: 2.2.3
+      '@nomos-ui/core': 0.0.5(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@radix-ui/react-slot': 1.3.3(@types/react@19.2.8)(react@19.2.3)
+      '@tailwindcss/postcss': 4.3.3
+      '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))
+      class-variance-authority: 0.7.1
+      clsx: 2.1.1
       lucide-react: 0.548.0(react@19.2.3)
-      pluralize: 8.0.0
       react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
       react-hook-form: 7.70.0(react@19.2.3)
-      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
       tailwind-merge: 3.6.0
-      uuid4: 2.0.3
-      zod: 4.4.3
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@tailwindcss/postcss'
-      - '@tailwindcss/vite'
-      - '@types/react'
-      - '@types/react-dom'
-      - class-variance-authority
-      - clsx
-      - react-dom
-      - sonner
-      - vite
 
-  '@nomos-ui/uanela-redux-next@0.3.2(3130f55d88a1590b20b45c26ea32d298)':
+  '@nomos-ui/uanela-redux-next@0.3.2(409d01f8a69e26b7d98104ea47d4f675)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(7e008ef1eda00c0a1eadea613e36b3c6)
-      '@nomos-ui/core': 0.5.2(b6f43430c8b30ea6c80d5be61c7b73d3)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(ef0fce18128082f8b0c7fcce4051eaf5)
-      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
-      change-case-all: 2.1.0
-      deep-equal: 2.2.3
-      pluralize: 8.0.0
-      react: 19.2.3
-      react-hook-form: 7.70.0(react@19.2.3)
-      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
-      tailwind-merge: 3.6.0
-      uuid4: 2.0.3
-      zod: 4.4.3
-    transitivePeerDependencies:
-      - '@radix-ui/react-slot'
-      - '@tailwindcss/postcss'
-      - '@tailwindcss/vite'
-      - class-variance-authority
-      - clsx
-      - react-dom
-
-  '@nomos-ui/uanela-redux-next@0.3.2(3b38ce918ad9efa40fb45db793e4294f)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(42431b10d17312e6c87c83bfad232d33)
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(3e35f7b623e967a61a665c8a34a102a5)
+      '@nomos-ui/common': 0.3.2(b4219f4a19b6577779cd2b30ca3ddb4d)
+      '@nomos-ui/core': 0.5.3(20585625621a57e0f5cb335f808c7d5c)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(41a7f3795e944f300bfdb6e9e35728c9)
       '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
       change-case-all: 2.1.0
       deep-equal: 2.2.3
@@ -7014,44 +6515,12 @@ snapshots:
       - clsx
       - react-dom
 
-  '@nomos-ui/uanela-redux-next@0.3.2(408f90f123b5da2ed939e964f858d568)':
+  '@nomos-ui/uanela-redux-next@0.3.2(468e6f98ad5e4cdefb30ece74f4546e3)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(42431b10d17312e6c87c83bfad232d33)
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(404bec6693750bd65b10f1e17891a8c9)
-      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
-      change-case-all: 2.1.0
-      deep-equal: 2.2.3
-      lucide-react: 0.548.0(react@19.2.3)
-      pluralize: 8.0.0
-      react: 19.2.3
-      react-hook-form: 7.70.0(react@19.2.3)
-      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
-      tailwind-merge: 3.6.0
-      uuid4: 2.0.3
-      zod: 4.4.3
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@tailwindcss/postcss'
-      - '@tailwindcss/vite'
-      - '@types/react'
-      - '@types/react-dom'
-      - class-variance-authority
-      - clsx
-      - react-dom
-      - sonner
-      - vite
-
-  '@nomos-ui/uanela-redux-next@0.3.2(6b273d8efbf65db535d22587ebaf0364)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(9cadfd73e4d54facace05f4f11742ae2)
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(3e35f7b623e967a61a665c8a34a102a5)
+      '@nomos-ui/common': 0.3.2(077b6d3bb20d5f2da6e9239758737ade)
+      '@nomos-ui/core': 0.5.3(fa205f368de9418eed62c0b77f193baa)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(decebdc6c070cb9ec04283653f09d4d7)
       '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
       change-case-all: 2.1.0
       deep-equal: 2.2.3
@@ -7071,101 +6540,12 @@ snapshots:
       - clsx
       - react-dom
 
-  '@nomos-ui/uanela-redux-next@0.3.2(a962ef9e485bbfa72d625cee395d0a4b)':
+  '@nomos-ui/uanela-redux-next@0.3.2(5073049f8ed7e64eed38b9d1d547c5b2)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(42431b10d17312e6c87c83bfad232d33)
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(3e35f7b623e967a61a665c8a34a102a5)
-      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
-      change-case-all: 2.1.0
-      deep-equal: 2.2.3
-      lucide-react: 0.548.0(react@19.2.3)
-      pluralize: 8.0.0
-      react: 19.2.3
-      react-hook-form: 7.70.0(react@19.2.3)
-      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
-      tailwind-merge: 3.6.0
-      uuid4: 2.0.3
-      zod: 4.4.3
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@tailwindcss/postcss'
-      - '@tailwindcss/vite'
-      - '@types/react'
-      - '@types/react-dom'
-      - class-variance-authority
-      - clsx
-      - react-dom
-      - sonner
-      - vite
-
-  '@nomos-ui/uanela-redux-next@0.3.2(acfb2b16a940236682187449ee8b373a)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(11a81a6a3f5891ee3ec8dda585f8dd15)
-      '@nomos-ui/core': 0.5.2(1586084cfbfec668c39559a1e442cfb4)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(a3dc927f1044ac36035b116aff44e8be)
-      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
-      change-case-all: 2.1.0
-      deep-equal: 2.2.3
-      lucide-react: 0.548.0(react@19.2.3)
-      pluralize: 8.0.0
-      react: 19.2.3
-      react-hook-form: 7.70.0(react@19.2.3)
-      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
-      tailwind-merge: 3.6.0
-      uuid4: 2.0.3
-      zod: 4.4.3
-    transitivePeerDependencies:
-      - '@radix-ui/react-slot'
-      - '@tailwindcss/postcss'
-      - '@tailwindcss/vite'
-      - class-variance-authority
-      - clsx
-      - react-dom
-
-  '@nomos-ui/uanela-redux-next@0.3.2(c538528be61b8b2b9e7bd10c9b46a238)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(11a81a6a3f5891ee3ec8dda585f8dd15)
-      '@nomos-ui/core': 0.5.2(1586084cfbfec668c39559a1e442cfb4)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(d7c7a4e299f7eab8da74389c6cabf865)
-      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
-      change-case-all: 2.1.0
-      deep-equal: 2.2.3
-      lucide-react: 0.548.0(react@19.2.3)
-      pluralize: 8.0.0
-      react: 19.2.3
-      react-hook-form: 7.70.0(react@19.2.3)
-      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
-      tailwind-merge: 3.6.0
-      uuid4: 2.0.3
-      zod: 4.4.3
-    transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
-      - '@radix-ui/react-slot'
-      - '@tailwindcss/postcss'
-      - '@tailwindcss/vite'
-      - '@types/react'
-      - '@types/react-dom'
-      - class-variance-authority
-      - clsx
-      - react-dom
-      - sonner
-      - vite
-
-  '@nomos-ui/uanela-redux-next@0.3.2(c8f86bad59460978a8579a5ab7e39758)':
-    dependencies:
-      '@nomos-ui/common': 0.3.2(78eba7667c0571b8648d4054da44337e)
-      '@nomos-ui/core': 0.5.2(9eb3fc82fe44ef1a215be4877d5b8c1e)
-      '@nomos-ui/form': 0.1.2(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(b9cb1122558cf2eed4ce9d324da80253)
+      '@nomos-ui/common': 0.5.2(a3da40df28e3de8e921888ef72471cf5)
+      '@nomos-ui/core': 0.5.3(36ed9a3f2006a1f21289f44eb98cbb31)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(05baef8dd175fe34b643fdf856ffc6ea)
       '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
       change-case-all: 2.1.0
       deep-equal: 2.2.3
@@ -7185,15 +6565,16 @@ snapshots:
       - clsx
       - react-dom
 
-  '@nomos-ui/uanela-redux-next@0.3.2(df4692b8c5adda6dbcae6954d12ff4ff)':
+  '@nomos-ui/uanela-redux-next@0.3.2(6b7a10f3decfe8d212c4a670feee06ac)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(7e008ef1eda00c0a1eadea613e36b3c6)
-      '@nomos-ui/core': 0.5.2(b6f43430c8b30ea6c80d5be61c7b73d3)
-      '@nomos-ui/form': 0.2.1(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
-      '@nomos-ui/layout': 0.0.6(52dc77a236182c9f77a3bfd4bbc7fd8d)
+      '@nomos-ui/common': 0.5.2(3cfea6a3195918fda666c46799278cef)
+      '@nomos-ui/core': 0.5.3(98a66dadf6fd36a8ecc7e067c0fd5628)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(4ee0020a1a2df200d11fe1808c533bd6)
       '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
       change-case-all: 2.1.0
       deep-equal: 2.2.3
+      lucide-react: 0.562.0(react@19.2.3)
       pluralize: 8.0.0
       react: 19.2.3
       react-hook-form: 7.70.0(react@19.2.3)
@@ -7202,25 +6583,44 @@ snapshots:
       uuid4: 2.0.3
       zod: 4.4.3
     transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
       - '@radix-ui/react-slot'
       - '@tailwindcss/postcss'
       - '@tailwindcss/vite'
-      - '@types/react'
-      - '@types/react-dom'
       - class-variance-authority
       - clsx
       - react-dom
-      - sonner
-      - vite
 
-  '@nomos-ui/uanela-redux-next@0.3.2(f69c76a2d2a0588a717c83a38faab866)':
+  '@nomos-ui/uanela-redux-next@0.3.2(6b86b893c3796c90a5f732a45d7dfa9e)':
     dependencies:
-      '@nomos-ui/common': 0.3.2(9cadfd73e4d54facace05f4f11742ae2)
-      '@nomos-ui/core': 0.5.2(39ededf64754640f545cfb4df484bbcb)
-      '@nomos-ui/layout': 0.0.6(@radix-ui/react-slot@1.3.3(@types/react@19.2.8)(react@19.2.3))(@tailwindcss/postcss@4.3.3)(@tailwindcss/vite@4.3.3(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))(class-variance-authority@0.7.1)(clsx@2.1.1)(lucide-react@0.548.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(tailwind-merge@3.6.0)
+      '@nomos-ui/common': 0.3.2(2ce4338e951ceaff35d5d429542a4a6c)
+      '@nomos-ui/core': 0.5.3(275c53e4d077f6595f68c49f52d12c1b)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(4ee0020a1a2df200d11fe1808c533bd6)
+      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
+      change-case-all: 2.1.0
+      deep-equal: 2.2.3
+      lucide-react: 0.562.0(react@19.2.3)
+      pluralize: 8.0.0
+      react: 19.2.3
+      react-hook-form: 7.70.0(react@19.2.3)
+      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
+      tailwind-merge: 3.6.0
+      uuid4: 2.0.3
+      zod: 4.4.3
+    transitivePeerDependencies:
+      - '@radix-ui/react-slot'
+      - '@tailwindcss/postcss'
+      - '@tailwindcss/vite'
+      - class-variance-authority
+      - clsx
+      - react-dom
+
+  '@nomos-ui/uanela-redux-next@0.3.2(b362d3b442fdc15ac4b9c79d9c0115c7)':
+    dependencies:
+      '@nomos-ui/common': 0.3.2(b4219f4a19b6577779cd2b30ca3ddb4d)
+      '@nomos-ui/core': 0.5.3(96728c624141396fe938a72e76e0ab69)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(41a7f3795e944f300bfdb6e9e35728c9)
       '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
       change-case-all: 2.1.0
       deep-equal: 2.2.3
@@ -7233,19 +6633,62 @@ snapshots:
       uuid4: 2.0.3
       zod: 4.4.3
     transitivePeerDependencies:
-      - '@radix-ui/react-accordion'
-      - '@radix-ui/react-dialog'
-      - '@radix-ui/react-hover-card'
       - '@radix-ui/react-slot'
       - '@tailwindcss/postcss'
       - '@tailwindcss/vite'
-      - '@types/react'
-      - '@types/react-dom'
       - class-variance-authority
       - clsx
       - react-dom
-      - sonner
-      - vite
+
+  '@nomos-ui/uanela-redux-next@0.3.2(e01766208a62903259c041132d08c144)':
+    dependencies:
+      '@nomos-ui/common': 0.3.2(ecba66b05477935a067a0b42047d8bf5)
+      '@nomos-ui/core': 0.5.3(8b216b8877a6c2f4e327ecec82d9fa4e)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@25.9.5)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(05baef8dd175fe34b643fdf856ffc6ea)
+      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
+      change-case-all: 2.1.0
+      deep-equal: 2.2.3
+      lucide-react: 0.562.0(react@19.2.3)
+      pluralize: 8.0.0
+      react: 19.2.3
+      react-hook-form: 7.70.0(react@19.2.3)
+      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
+      tailwind-merge: 3.6.0
+      uuid4: 2.0.3
+      zod: 4.4.3
+    transitivePeerDependencies:
+      - '@radix-ui/react-slot'
+      - '@tailwindcss/postcss'
+      - '@tailwindcss/vite'
+      - class-variance-authority
+      - clsx
+      - react-dom
+
+  '@nomos-ui/uanela-redux-next@0.3.2(fd323315fab08d7cc4a309a06c813848)':
+    dependencies:
+      '@nomos-ui/common': 0.5.2(d553b0582850f05274a5f6291927443b)
+      '@nomos-ui/core': 0.5.3(77f3d819b788acbf71e479b607265a6d)
+      '@nomos-ui/form': 0.4.10(@radix-ui/react-accordion@1.2.20(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-dialog@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@radix-ui/react-hover-card@1.1.23(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@reduxjs/toolkit@2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3))(@types/react-dom@19.2.4(@types/react@19.2.8))(@types/react@19.2.8)(change-case-all@2.1.0)(deep-equal@2.2.3)(pluralize@8.0.0)(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)(sonner@2.0.7(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(vite@8.2.0(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1))(zod@4.4.3)
+      '@nomos-ui/layout': 0.0.6(41a7f3795e944f300bfdb6e9e35728c9)
+      '@reduxjs/toolkit': 2.11.2(react-redux@9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
+      change-case-all: 2.1.0
+      deep-equal: 2.2.3
+      lucide-react: 0.548.0(react@19.2.3)
+      pluralize: 8.0.0
+      react: 19.2.3
+      react-hook-form: 7.70.0(react@19.2.3)
+      react-redux: 9.2.0(@types/react@19.2.8)(react@19.2.3)(redux@5.0.1)
+      tailwind-merge: 3.6.0
+      uuid4: 2.0.3
+      zod: 4.4.3
+    transitivePeerDependencies:
+      - '@radix-ui/react-slot'
+      - '@tailwindcss/postcss'
+      - '@tailwindcss/vite'
+      - class-variance-authority
+      - clsx
+      - react-dom
 
   '@oxc-project/types@0.142.0': {}
 
@@ -10372,6 +9815,8 @@ snapshots:
 
   reselect@5.1.1: {}
 
+  reselect@5.3.0: {}
+
   resolve-cwd@3.0.0:
     dependencies:
       resolve-from: 5.0.0
@@ -10923,6 +10368,10 @@ snapshots:
       '@types/react': 19.2.8
 
   use-sync-external-store@1.6.0(react@19.2.3):
+    dependencies:
+      react: 19.2.3
+
+  use-sync-external-store@1.7.0(react@19.2.3):
     dependencies:
       react: 19.2.3
 

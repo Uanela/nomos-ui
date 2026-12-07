@@ -1,6 +1,6 @@
 {
   "name": "@nomos-ui/uanela-redux-next",
-  "version": "0.7.9",
+  "version": "0.7.10",
   "description": "Uanela Como Redux & Next ToolKit",
   "module": "dist/exports/index.js",
   "types": "dist/exports/index.d.ts",
@@ -34,6 +34,9 @@
   "license": "MIT",
   "packageManager": "pnpm@10.13.1",
   "devDependencies": {
+    "@nomos-ui/common": "^0.5.2",
+    "@nomos-ui/core": "^0.5.3",
+    "@nomos-ui/form": "^0.4.10",
     "@reduxjs/toolkit": "^2.11.2",
     "@types/deep-equal": "^1.0.4",
     "@types/node": "^25.0.6",
@@ -53,8 +56,9 @@
     "zod": "^4.3.5"
   },
   "peerDependencies": {
-    "@nomos-ui/common": "^0.2.5",
-    "@nomos-ui/form": "^0.2.0",
+    "@nomos-ui/common": "^0.5.0",
+    "@nomos-ui/core": "^0.5.0",
+    "@nomos-ui/form": "^0.4.0",
     "@reduxjs/toolkit": "^2.11.2",
     "change-case-all": "^2.1.0",
     "deep-equal": "^2.2.3",
@@ -67,10 +71,6 @@
     "zod": "^4.3.5"
   },
   "dependencies": {
-    "@nomos-ui/common": "^0.5.1",
-    "@nomos-ui/core": "^0.5.2",
-    "@nomos-ui/layout": "^0.0.6",
-    "@nomos-ui/uanela-redux-next": "^0.3.1",
     "uuid4": "^2.0.3"
   }
 }
