@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, ReactNode } from "react";
-import { RouterAdapter } from "../types";
+import { RouterAdapter } from "../types/index.js";
 
 /**
  * Configuration for custom Link components to support different routing systems

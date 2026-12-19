@@ -1,6 +1,6 @@
 import * as React from "react";
 import * as SwitchPrimitive from "@radix-ui/react-switch";
-import { cn } from "../../utils/shadcn-ui/utils";
+import { cn } from "../../utils/shadcn-ui/utils.js";
 
 function Switch({
   className,

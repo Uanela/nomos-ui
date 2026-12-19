@@ -1,6 +1,6 @@
 import React from "react";
 import { Dispatch, SetStateAction, useState } from "react";
-import SidebarItem, { SidebarItemProps } from "./item";
+import SidebarItem, { SidebarItemProps } from "./item.js";
 import { twMerge } from "tailwind-merge";
 import { Input } from "@nomos-ui/form";
 

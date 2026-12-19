@@ -10,11 +10,11 @@ import {
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import uuid4 from "uuid4";
-import TableData from "./table-data";
-import ActionButton, { ActionButtonProps } from "./action-button";
-import ConfirmDeleteModal from "./confirm-delete.modal";
-import { ListPageTemplateProps } from "../template";
-import { SuccessComponentProps } from "../../../query-boundary";
+import TableData from "./table-data.js";
+import ActionButton, { ActionButtonProps } from "./action-button.js";
+import ConfirmDeleteModal from "./confirm-delete.modal.js";
+import { ListPageTemplateProps } from "../template.js";
+import { SuccessComponentProps } from "../../../query-boundary.js";
 import { twMerge } from "tailwind-merge";
 
 export type TableActionOption<T extends BaseData> = Omit<

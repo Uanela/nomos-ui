@@ -1,6 +1,6 @@
 "use client";
 
-import Button from "./button";
+import Button from "./button.js";
 import {
   Dialog,
   DialogContent,
@@ -9,7 +9,7 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "./shadcn-ui/dialog";
+} from "./shadcn-ui/dialog.js";
 import { twMerge } from "tailwind-merge";
 import React from "react";
 import {

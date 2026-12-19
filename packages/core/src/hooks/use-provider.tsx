@@ -5,8 +5,8 @@ import {
   LinkConfig,
   NomosContext,
   ProviderConfig,
-} from "../components/provider";
-import { RouterAdapter } from "../types";
+} from "../components/provider.js";
+import { RouterAdapter } from "../types/index.js";
 
 /**
  * Normalized return shape of useProvider

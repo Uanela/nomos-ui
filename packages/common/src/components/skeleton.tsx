@@ -1,4 +1,4 @@
-import { cn } from "../utils/shadcn-ui/utils";
+import { cn } from "../utils/shadcn-ui/utils.js";
 
 function Skeleton({ className, ...props }: React.ComponentProps<"div">) {
   return (

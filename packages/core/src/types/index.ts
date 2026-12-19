@@ -1,4 +1,4 @@
-import { LinkConfig } from "../components/provider";
+import { LinkConfig } from "../components/provider.js";
 
 /**
  * The contract every router adapter must implement.

@@ -1,25 +1,26 @@
 {
   "name": "@nomos-ui/core",
-  "version": "0.5.4",
+  "version": "0.6.0",
+  "type": "module",
   "description": "The Shadcn library for building robust React layouts",
-  "main": "dist/index.js",
+  "main": "dist/exports/index.js",
   "module": "dist/exports/index.js",
   "types": "dist/exports/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/exports/index.d.ts",
       "import": "./dist/exports/index.js",
-      "require": "./dist/exports/index.js"
+      "default": "./dist/exports/index.js"
     },
     "./utils": {
       "types": "./dist/exports/utils/index.d.ts",
       "import": "./dist/exports/utils/index.js",
-      "require": "./dist/exports/utils/index.js"
+      "default": "./dist/exports/utils/index.js"
     },
     "./hooks": {
       "types": "./dist/exports/hooks.d.ts",
       "import": "./dist/exports/hooks.js",
-      "require": "./dist/exports/hooks.js"
+      "default": "./dist/exports/hooks.js"
     }
   },
   "typesVersions": {
@@ -91,7 +92,7 @@
     "@tailwindcss/vite": "^4.1.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^0.548.0",
+    "lucide-react": "^0.548.0 || ^1.0.0",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0",
     "react-hook-form": "^7.0.0",

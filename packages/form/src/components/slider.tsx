@@ -4,7 +4,7 @@ import { AsteriskIcon } from "lucide-react";
 import {
   Slider as ShadcnSlider,
   SliderProps as ShadcnSliderProps,
-} from "./shadcn-ui/slider";
+} from "./shadcn-ui/slider.js";
 
 export type SliderProps = {
   className?: string;

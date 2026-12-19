@@ -2,7 +2,7 @@ import React, { useCallback } from "react";
 import { z } from "zod";
 import { twMerge } from "tailwind-merge";
 import { Modal, ModalProps } from "@nomos-ui/common/modals";
-import CreateDataWrapper from "../data-manipulation/create-data-wrapper";
+import CreateDataWrapper from "../data-manipulation/create-data-wrapper.js";
 import { UseFormReturn } from "react-hook-form";
 
 /**

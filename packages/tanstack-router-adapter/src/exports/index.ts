@@ -1,3 +1,3 @@
-import { TanstackRouterAdapter } from "..";
+import { TanstackRouterAdapter } from "../index.js";
 
 export { TanstackRouterAdapter };

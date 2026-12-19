@@ -1,5 +1,5 @@
 import { type ReactElement } from "react";
-import { BaseData } from "./table";
+import { BaseData } from "./table.js";
 import { LucideProps } from "lucide-react";
 import { twMerge } from "tailwind-merge";
 import { Link } from "@nomos-ui/core";

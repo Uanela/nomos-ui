@@ -1,3 +1,3 @@
-import Navbar from "../components/navbar";
+import Navbar from "../components/navbar.js";
 
 export { Navbar };

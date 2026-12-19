@@ -1,20 +1,21 @@
 {
   "name": "@nomos-ui/layout",
-  "version": "0.0.8",
+  "version": "0.1.0",
+  "type": "module",
   "description": "The Shadcn library for building robust React layouts",
-  "main": "dist/index.js",
+  "main": "dist/exports/index.js",
   "module": "dist/exports/index.js",
   "types": "dist/exports/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/exports/index.d.ts",
       "import": "./dist/exports/index.js",
-      "require": "./dist/exports/index.js"
+      "default": "./dist/exports/index.js"
     },
     "./dashboard": {
       "types": "./dist/exports/dashboard/index.d.ts",
       "import": "./dist/exports/dashboard/index.js",
-      "require": "./dist/exports/dashboard/index.js"
+      "default": "./dist/exports/dashboard/index.js"
     }
   },
   "typesVersions": {
@@ -84,14 +85,14 @@
     "vitest": "^4.0.3"
   },
   "peerDependencies": {
-    "@nomos-ui/core": "^0.5.0",
-    "@nomos-ui/form": "^0.4.0",
+    "@nomos-ui/core": "^0.5.0 || ^0.6.0",
+    "@nomos-ui/form": "^0.4.0 || ^0.5.0",
     "@radix-ui/react-slot": "^1.2.3",
     "@tailwindcss/postcss": "^4.1.16",
     "@tailwindcss/vite": "^4.1.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^0.548.0",
+    "lucide-react": "^0.548.0 || ^1.0.0",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0",
     "react-hook-form": "^7.0.0",

@@ -1,6 +1,6 @@
 import { Control, Controller, FieldValues, Path } from "react-hook-form";
-import ImageInput, { ImageInputProps } from "./image-input";
-import { getNestedErrorMessage } from "../utils/helpers/form.helpers";
+import ImageInput, { ImageInputProps } from "./image-input.js";
+import { getNestedErrorMessage } from "../utils/helpers/form.helpers.js";
 
 export type FormImageInputProps<TFieldValues extends FieldValues> = Omit<
   ImageInputProps,

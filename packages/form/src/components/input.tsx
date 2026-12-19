@@ -1,7 +1,7 @@
 import * as React from "react";
 import { useMemo, useState } from "react";
 import { AsteriskIcon, EyeIcon, EyeOffIcon, SearchIcon } from "lucide-react";
-import { cn } from "../utils/shadcn-ui/utils";
+import { cn } from "../utils/shadcn-ui/utils.js";
 
 /**
  * Props for the enhanced Input component

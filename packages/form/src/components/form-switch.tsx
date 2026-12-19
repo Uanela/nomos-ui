@@ -5,8 +5,8 @@ import {
   Path,
   PathValue,
 } from "react-hook-form";
-import Switch, { SwitchProps } from "./switch";
-import { getNestedErrorMessage } from "../utils/helpers/form.helpers";
+import Switch, { SwitchProps } from "./switch.js";
+import { getNestedErrorMessage } from "../utils/helpers/form.helpers.js";
 
 /**
  * Props for the `FormSwitch` component with type-safe form integration.

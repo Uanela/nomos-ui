@@ -1,20 +1,21 @@
 {
   "name": "@nomos-ui/common",
-  "version": "0.5.3",
+  "version": "0.6.0",
+  "type": "module",
   "description": "The Shadcn library for robust React applications",
-  "main": "dist/index.js",
+  "main": "dist/exports/index.js",
   "module": "dist/exports/index.js",
   "types": "dist/exports/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/exports/index.d.ts",
       "import": "./dist/exports/index.js",
-      "require": "./dist/exports/index.js"
+      "default": "./dist/exports/index.js"
     },
     "./modals": {
       "types": "./dist/exports/modals.d.ts",
       "import": "./dist/exports/modals.js",
-      "require": "./dist/exports/modals.js"
+      "default": "./dist/exports/modals.js"
     }
   },
   "typesVersions": {
@@ -83,7 +84,7 @@
     "vitest": "^4.0.3"
   },
   "peerDependencies": {
-    "@nomos-ui/core": "^0.5.0",
+    "@nomos-ui/core": "^0.5.0 || ^0.6.0",
     "@radix-ui/react-accordion": "^1.2.12",
     "@radix-ui/react-dialog": "^1.1.15",
     "@radix-ui/react-hover-card": "^1.1.15",
@@ -92,7 +93,7 @@
     "@tailwindcss/vite": "^4.1.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^0.548.0",
+    "lucide-react": "^0.548.0 || ^1.0.0",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0",
     "react-hook-form": "^7.0.0",

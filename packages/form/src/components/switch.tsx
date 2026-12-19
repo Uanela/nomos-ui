@@ -2,7 +2,7 @@ import * as React from "react";
 import * as SwitchPrimitive from "@radix-ui/react-switch";
 import { twMerge } from "tailwind-merge";
 import { AsteriskIcon } from "lucide-react";
-import { Switch as ShadcnSwitch } from "./shadcn-ui/switch";
+import { Switch as ShadcnSwitch } from "./shadcn-ui/switch.js";
 
 export type SwitchProps = {
   className?: string;

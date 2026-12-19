@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ListPageProps } from "./list-page";
-import { TableField } from "./table/types";
-import QueryBoundary from "../../query-boundary";
-import Table, { BaseData, TableActionTypes, TableProps } from "./table/table";
+import { ListPageProps } from "./list-page.js";
+import { TableField } from "./table/types/index.js";
+import QueryBoundary from "../../query-boundary.js";
+import Table, { BaseData, TableActionTypes, TableProps } from "./table/table.js";
 import { Input, Select } from "@nomos-ui/form";
 import { Button } from "@nomos-ui/common";
 import { ChevronLeftIcon, ChevronRightIcon } from "lucide-react";
-import HeaderActionButtons from "./header-action-buttons";
+import HeaderActionButtons from "./header-action-buttons.js";
 import { twMerge } from "tailwind-merge";
 import { useProvider } from "@nomos-ui/core";
 import { extractMutation } from "@nomos-ui/core/utils";

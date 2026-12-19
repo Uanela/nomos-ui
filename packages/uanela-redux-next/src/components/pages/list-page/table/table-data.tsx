@@ -1,7 +1,7 @@
 import React from "react";
 import { twMerge } from "tailwind-merge";
-import { BaseData } from "./table";
-import { TableField } from "./types";
+import { BaseData } from "./table.js";
+import { TableField } from "./types/index.js";
 
 export default function TableData<T extends BaseData>({
   className,
