@@ -1,14 +1,16 @@
 {
   "name": "@nomos-ui/uanela-redux-next",
-  "version": "0.7.11",
+  "version": "0.8.0",
+  "type": "module",
   "description": "Uanela Como Redux & Next ToolKit",
+  "main": "dist/exports/index.js",
   "module": "dist/exports/index.js",
   "types": "dist/exports/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/exports/index.d.ts",
       "import": "./dist/exports/index.js",
-      "require": "./dist/exports/index.js"
+      "default": "./dist/exports/index.js"
     }
   },
   "typesVersions": {
@@ -56,13 +58,13 @@
     "zod": "^4.3.5"
   },
   "peerDependencies": {
-    "@nomos-ui/common": "^0.5.0",
-    "@nomos-ui/core": "^0.5.0",
-    "@nomos-ui/form": "^0.4.0",
+    "@nomos-ui/common": "^0.5.0 || ^0.6.0",
+    "@nomos-ui/core": "^0.5.0 || ^0.6.0",
+    "@nomos-ui/form": "^0.4.0 || ^0.5.0",
     "@reduxjs/toolkit": "^2.11.2",
     "change-case-all": "^2.1.0",
     "deep-equal": "^2.2.3",
-    "lucide-react": "^0.562.0",
+    "lucide-react": "^0.562.0 || ^1.0.0",
     "pluralize": "^8.0.0",
     "react": "^19.2.3",
     "react-hook-form": "^7.70.0",
