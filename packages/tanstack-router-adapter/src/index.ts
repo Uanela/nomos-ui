@@ -6,7 +6,7 @@ import {
   useSearch,
 } from "@tanstack/react-router";
 import { RouterAdapter } from "@nomos-ui/core";
-import { useUpdateSearchParams } from "./hooks/use-update-search-params";
+import { useUpdateSearchParams } from "./hooks/use-update-search-params.js";
 
 /**
  * Returns a normalized search params object with a `.get()` interface.

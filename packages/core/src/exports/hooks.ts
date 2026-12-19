@@ -1,1 +1,1 @@
-export * from "../hooks/core-adapter";
+export * from "../hooks/core-adapter.js";

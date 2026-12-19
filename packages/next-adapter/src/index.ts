@@ -5,7 +5,7 @@ import {
   usePathname as useNextPathname,
   useRouter,
 } from "next/navigation";
-import useNextUpdateSearchParams from "./hooks/use-update-search-params";
+import useNextUpdateSearchParams from "./hooks/use-update-search-params.js";
 import { RouterAdapter } from "@nomos-ui/core";
 
 /**

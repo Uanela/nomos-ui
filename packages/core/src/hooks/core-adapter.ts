@@ -1,4 +1,4 @@
-import { useProvider } from "./use-provider";
+import { useProvider } from "./use-provider.js";
 
 /**
  * Returns a normalized search params object with a `.get()` interface.

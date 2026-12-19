@@ -1,7 +1,7 @@
 "use client";
 
 import { forwardRef } from "react";
-import { useProvider } from "../hooks/use-provider";
+import { useProvider } from "../hooks/use-provider.js";
 
 type LinkProps = {
   href: string;

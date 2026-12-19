@@ -1,6 +1,6 @@
 import { Control, Controller, FieldValues, Path } from "react-hook-form";
-import FileInput, { FileInputProps } from "./file-input";
-import { getNestedErrorMessage } from "../utils/helpers/form.helpers";
+import FileInput, { FileInputProps } from "./file-input.js";
+import { getNestedErrorMessage } from "../utils/helpers/form.helpers.js";
 
 /**
  * Props for the `FormFileInput` component with type-safe form integration.

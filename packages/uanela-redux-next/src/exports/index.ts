@@ -1,14 +1,14 @@
-import ListPage from "../components/pages/list-page/list-page";
-import ListPageTemplate from "../components/pages/list-page/template";
-import ApiProvider, { useApi } from "../components/api-provider";
-import CreateDataModal from "../components/modals/create.modal";
-import UpdateDataModal from "../components/modals/update.modal";
-import CreateDataPage from "../components/pages/create-data-page";
-import UpdateDataPage from "../components/pages/update-data-page";
+import ListPage from "../components/pages/list-page/list-page.js";
+import ListPageTemplate from "../components/pages/list-page/template.js";
+import ApiProvider, { useApi } from "../components/api-provider.js";
+import CreateDataModal from "../components/modals/create.modal.js";
+import UpdateDataModal from "../components/modals/update.modal.js";
+import CreateDataPage from "../components/pages/create-data-page/index.js";
+import UpdateDataPage from "../components/pages/update-data-page/index.js";
 import {
   TableField,
   TableFieldInputType,
-} from "../components/pages/list-page/table/types";
+} from "../components/pages/list-page/table/types/index.js";
 
 export {
   ListPage,

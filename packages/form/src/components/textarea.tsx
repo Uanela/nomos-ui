@@ -1,7 +1,7 @@
 import * as React from "react";
 import { useState, useMemo } from "react";
 import { AsteriskIcon } from "lucide-react";
-import { cn } from "../utils/shadcn-ui/utils";
+import { cn } from "../utils/shadcn-ui/utils.js";
 import { twMerge } from "tailwind-merge";
 
 /**

@@ -5,9 +5,9 @@ import {
   Path,
   PathValue,
 } from "react-hook-form";
-import Textarea from "./textarea";
+import Textarea from "./textarea.js";
 import React from "react";
-import { getNestedErrorMessage } from "../utils/helpers/form.helpers";
+import { getNestedErrorMessage } from "../utils/helpers/form.helpers.js";
 
 /**
  * Props for the `FormTextarea` component with type-safe form integration

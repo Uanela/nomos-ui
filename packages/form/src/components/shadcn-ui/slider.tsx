@@ -1,6 +1,6 @@
 import * as React from "react";
 import * as SliderPrimitive from "@radix-ui/react-slider";
-import { cn } from "../../utils/shadcn-ui/utils";
+import { cn } from "../../utils/shadcn-ui/utils.js";
 
 export type TipProps = Omit<
   React.HTMLAttributes<HTMLSpanElement>,

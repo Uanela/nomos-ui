@@ -3,7 +3,7 @@ import { z } from "zod";
 import { FieldValues, UseFormReturn } from "react-hook-form";
 import { twMerge } from "tailwind-merge";
 import { Modal, ModalProps } from "@nomos-ui/common/modals";
-import UpdateDataWrapper from "../data-manipulation/update-data-wrapper";
+import UpdateDataWrapper from "../data-manipulation/update-data-wrapper.js";
 
 /**
  * Props for the UpdateDataModal component

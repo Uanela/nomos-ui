@@ -2,9 +2,9 @@ import { PlusIcon } from "lucide-react";
 import { usePathname, useNavigate } from "@nomos-ui/core/hooks";
 import React from "react";
 import { Button } from "@nomos-ui/common";
-import { ListPageProps } from "./list-page";
-import { ListPageTemplateProps } from "./template";
-import { BaseData } from "./table/table";
+import { ListPageProps } from "./list-page.js";
+import { ListPageTemplateProps } from "./template.js";
+import { BaseData } from "./table/table.js";
 
 /**
  * Props for the HeaderActionButtons component

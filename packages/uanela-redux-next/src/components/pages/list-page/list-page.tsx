@@ -1,9 +1,9 @@
 import React from "react";
-import ListPageTemplate, { ListPageTemplateProps } from "./template";
-import { TableField } from "./table/types";
-import PageTitleAndDescription from "../components/page-title-and-description";
+import ListPageTemplate, { ListPageTemplateProps } from "./template.js";
+import { TableField } from "./table/types/index.js";
+import PageTitleAndDescription from "../components/page-title-and-description.js";
 import { twMerge } from "tailwind-merge";
-import { BaseData } from "./table/table";
+import { BaseData } from "./table/table.js";
 
 /**
  * Props for the ListPage component

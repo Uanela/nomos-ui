@@ -1,8 +1,8 @@
 import React from "react";
 import { z } from "zod";
 import { FieldValues, UseFormReturn } from "react-hook-form";
-import UpdateDataWrapper from "../../data-manipulation/update-data-wrapper";
-import PageTitleAndDescription from "../components/page-title-and-description";
+import UpdateDataWrapper from "../../data-manipulation/update-data-wrapper.js";
+import PageTitleAndDescription from "../components/page-title-and-description.js";
 import { useParams } from "@nomos-ui/core/hooks";
 
 /**

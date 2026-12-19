@@ -1,3 +1,3 @@
-import { NextAdapter } from "..";
+import { NextAdapter } from "../index.js";
 
 export { NextAdapter };

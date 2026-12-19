@@ -3,7 +3,7 @@ import { FieldValues, UseFormReturn } from "react-hook-form";
 import { z } from "zod";
 import { useProvider } from "@nomos-ui/core";
 import { extractMutation } from "@nomos-ui/core/utils";
-import QueryBoundary from "../query-boundary";
+import QueryBoundary from "../query-boundary.js";
 
 /**
  * Props for the UpdateDataWrapper component

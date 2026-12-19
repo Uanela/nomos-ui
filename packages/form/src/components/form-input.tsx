@@ -5,9 +5,9 @@ import {
   Path,
   PathValue,
 } from "react-hook-form";
-import Input from "./input";
+import Input from "./input.js";
 import React from "react";
-import { getNestedErrorMessage } from "../utils/helpers/form.helpers";
+import { getNestedErrorMessage } from "../utils/helpers/form.helpers.js";
 
 /**
  * Props for the `FormInput` component with type-safe form integration

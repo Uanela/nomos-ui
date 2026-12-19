@@ -4,7 +4,7 @@ import * as React from "react";
 import { Slot } from "@radix-ui/react-slot";
 import { cva, type VariantProps } from "class-variance-authority";
 import { LoaderIcon } from "lucide-react";
-import { cn } from "../utils/shadcn-ui/utils";
+import { cn } from "../utils/shadcn-ui/utils.js";
 import { Link } from "@nomos-ui/core";
 
 const buttonVariants = cva(

@@ -5,9 +5,9 @@ import {
   Path,
   PathValue,
 } from 'react-hook-form';
-import Select, { SelectOption } from './select';
+import Select, { SelectOption } from './select.js';
 import React from 'react';
-import { getNestedErrorMessage } from '../utils/helpers/form.helpers';
+import { getNestedErrorMessage } from '../utils/helpers/form.helpers.js';
 
 /**
  * Props for the `FormSelect` component with type-safe form integration

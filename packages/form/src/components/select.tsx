@@ -5,7 +5,7 @@ import {
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "./shadcn-ui/select";
+} from "./shadcn-ui/select.js";
 import { twMerge } from "tailwind-merge";
 import { AsteriskIcon, X } from "lucide-react";
 import React from "react";

@@ -3,7 +3,7 @@
 import * as React from "react";
 import * as AccordionPrimitive from "@radix-ui/react-accordion";
 import { ChevronDownIcon } from "lucide-react";
-import { cn } from "../utils/shadcn-ui/utils";
+import { cn } from "../utils/shadcn-ui/utils.js";
 
 type ShadcnAcoordionProps = React.ComponentProps<
   typeof AccordionPrimitive.Root
